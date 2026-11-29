@@ -63799,6 +63799,20 @@ return [
 		'comments' => [
 		],
 	],
+	'runable.site' => [
+		'suffix' => 'runable.site',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Runable : https://runable.com/',
+			'Submitted by Omkar <support@runable.com>',
+		],
+	],
+	'runable.tech' => [
+		'suffix' => 'runable.tech',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
 	'биз.рус' => [
 		'suffix' => 'биз.рус',
 		'type' => 'PRIVATE',
