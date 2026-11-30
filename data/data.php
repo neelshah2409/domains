@@ -50842,6 +50842,14 @@ return [
 		'comments' => [
 		],
 	],
+	'deed.page' => [
+		'suffix' => 'deed.page',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Avatar 8 LLC : https://deed.page',
+			'Submitted by Avatar 8 LLC <ops@avatar33.com>',
+		],
+	],
 	'myfritz.link' => [
 		'suffix' => 'myfritz.link',
 		'type' => 'PRIVATE',
@@ -52544,6 +52552,14 @@ return [
 		'comments' => [
 			'Debian : https://www.debian.org/',
 			'Submitted by Peter Palfrader / Debian Sysadmin Team <dsa-publicsuffixlist@debian.org>',
+		],
+	],
+	'deepdynamic.space' => [
+		'suffix' => 'deepdynamic.space',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'DeepDynamic Inc : https://deepdynamic.dev',
+			'Submitted by Junhyeok Seo / DeepDynamic <mail@deepdynamic.net>',
 		],
 	],
 	'definima.io' => [
@@ -56402,6 +56418,14 @@ return [
 		'comments' => [
 			'freemyip.com : https://freemyip.com',
 			'Submitted by Cadence <contact@freemyip.com>',
+		],
+	],
+	'freshasite.com' => [
+		'suffix' => 'freshasite.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Fresha : https://www.fresha.com',
+			'Submitted by Fresha Security <security@fresha.com>',
 		],
 	],
 	'*.frusky.de' => [
