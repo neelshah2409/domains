@@ -44640,6 +44640,14 @@ return [
 		'comments' => [
 		],
 	],
+	'abasthan.app' => [
+		'suffix' => 'abasthan.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Abasthan : https://abasthan.com',
+			'Submitted by Dibyendu Saha <psl@abasthan.com>',
+		],
+	],
 	'abyme.dev' => [
 		'suffix' => 'abyme.dev',
 		'type' => 'PRIVATE',
@@ -50706,6 +50714,14 @@ return [
 			'Submitted by Aki Ueno <admin@aquapal.net>',
 		],
 	],
+	'artifen.site' => [
+		'suffix' => 'artifen.site',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Artifen : https://artifen.app',
+			'Submitted by Artifen <contact@artifen.app>',
+		],
+	],
 	'arvanedge.ir' => [
 		'suffix' => 'arvanedge.ir',
 		'type' => 'PRIVATE',
@@ -51156,6 +51172,14 @@ return [
 		'suffix' => 'square7.net',
 		'type' => 'PRIVATE',
 		'comments' => [
+		],
+	],
+	'brainerce.app' => [
+		'suffix' => 'brainerce.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Brainerce : https://brainerce.com',
+			'Submitted by Yosef <info@brainerce.com>',
 		],
 	],
 	'brave.app' => [
@@ -56190,6 +56214,14 @@ return [
 			'Submitted by Koen Van Isterdael <k.vanisterdael@fermax.be>',
 		],
 	],
+	'ferrite.run' => [
+		'suffix' => 'ferrite.run',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Ferrite : https://ferrite.cloud',
+			'Submitted by Ferrite Security <security@ferrite.run>',
+		],
+	],
 	'fh-muenster.io' => [
 		'suffix' => 'fh-muenster.io',
 		'type' => 'PRIVATE',
@@ -56284,6 +56316,14 @@ return [
 		'suffix' => 'fly.dev',
 		'type' => 'PRIVATE',
 		'comments' => [
+		],
+	],
+	'flypod.page' => [
+		'suffix' => 'flypod.page',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'flypod : https://flypod.dev/',
+			'Submitted by Sergio Serrano <psl@flypod.dev>',
 		],
 	],
 	'e2b.app' => [
@@ -59712,6 +59752,14 @@ return [
 			'Submitted by Heiki Lõhmus <hostmaster@lohmus.me>',
 		],
 	],
+	'*.loop32.app' => [
+		'suffix' => '*.loop32.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Loop32 : https://loop32.com',
+			'Submitted by Loop32 Ltd <admin@loop32.com>',
+		],
+	],
 	'lovable.app' => [
 		'suffix' => 'lovable.app',
 		'type' => 'PRIVATE',
@@ -62971,6 +63019,14 @@ return [
 		'comments' => [
 		],
 	],
+	'pdaspace.cz' => [
+		'suffix' => 'pdaspace.cz',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'PDAT s.r.o. : https://www.pdat.cz/',
+			'Submitted by PDAT <security@pdat.cz>',
+		],
+	],
 	'mypep.link' => [
 		'suffix' => 'mypep.link',
 		'type' => 'PRIVATE',
@@ -63433,6 +63489,20 @@ return [
 	],
 	'*.qualyhqportal.com' => [
 		'suffix' => '*.qualyhqportal.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'apps.aos.quanticxusercontent.com' => [
+		'suffix' => 'apps.aos.quanticxusercontent.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'QuantiCX : https://quanticx.com',
+			'Submitted by Federico Soldani <security@quanticx.com>',
+		],
+	],
+	'apps.aos.qa.quanticxusercontent.com' => [
+		'suffix' => 'apps.aos.qa.quanticxusercontent.com',
 		'type' => 'PRIVATE',
 		'comments' => [
 		],
@@ -66116,6 +66186,14 @@ return [
 		'comments' => [
 		],
 	],
+	'threadedstack.dev' => [
+		'suffix' => 'threadedstack.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'ThreadedStack : https://threadedstack.com',
+			'Submitted by Lance Tipton <abuse@threadedstack.com>',
+		],
+	],
 	'tickets.io' => [
 		'suffix' => 'tickets.io',
 		'type' => 'PRIVATE',
@@ -67063,6 +67141,20 @@ return [
 		'comments' => [
 		],
 	],
+	'myxclade.com' => [
+		'suffix' => 'myxclade.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'xclade Inc. : https://www.xclade.com',
+			'Submitted by xclade Security <security@xclade.com>',
+		],
+	],
+	'api.myxclade.com' => [
+		'suffix' => 'api.myxclade.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
 	'*.xenonconnect.de' => [
 		'suffix' => '*.xenonconnect.de',
 		'type' => 'PRIVATE',
@@ -67279,6 +67371,14 @@ return [
 		'suffix' => 'enterprisecloud.nu',
 		'type' => 'PRIVATE',
 		'comments' => [
+		],
+	],
+	'zite.so' => [
+		'suffix' => 'zite.so',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Zite : https://zite.com',
+			'Submitted by Zite Team <security@zite.com>',
 		],
 	],
 	'zone.id' => [
