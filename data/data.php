@@ -51042,6 +51042,14 @@ return [
 			'Submitted by Hazel Cora <hazy@besties.house>',
 		],
 	],
+	'bigscoots-staging.com' => [
+		'suffix' => 'bigscoots-staging.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'BigScoots : https://www.bigscoots.com/',
+			'Submitted by Justin Catello <security@bigscoots.com>',
+		],
+	],
 	'bnr.la' => [
 		'suffix' => 'bnr.la',
 		'type' => 'PRIVATE',
@@ -52814,6 +52822,14 @@ return [
 		'suffix' => 'you2.pl',
 		'type' => 'PRIVATE',
 		'comments' => [
+		],
+	],
+	'digicompute.dev' => [
+		'suffix' => 'digicompute.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'DigiBuffer Private Limited : https://digibuffer.com',
+			'Submitted by DigiBuffer <abuse@digicompute.app>',
 		],
 	],
 	'ondigitalocean.app' => [
@@ -56394,8 +56410,20 @@ return [
 		'comments' => [
 		],
 	],
+	'frmr.app' => [
+		'suffix' => 'frmr.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
 	'framercanvas.com' => [
 		'suffix' => 'framercanvas.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'framersandbox.com' => [
+		'suffix' => 'framersandbox.com',
 		'type' => 'PRIVATE',
 		'comments' => [
 		],
@@ -56528,14 +56556,6 @@ return [
 		'comments' => [
 			'FunkFeuer - Verein zur Förderung freier Netze : https://www.funkfeuer.at',
 			'Submitted by Daniel A. Maierhofer <vorstand@funkfeuer.at>',
-		],
-	],
-	'xwx.me' => [
-		'suffix' => 'xwx.me',
-		'type' => 'PRIVATE',
-		'comments' => [
-			'FurryBox : https://www.furry.box',
-			'Submitted by Aether <furry@org.digital>',
 		],
 	],
 	'fusebase.site' => [
@@ -57923,8 +57943,8 @@ return [
 			'Submitted by Brendan Falk <security@hercules.app>',
 		],
 	],
-	'hercules-app.com' => [
-		'suffix' => 'hercules-app.com',
+	'*.hercules.cloud' => [
+		'suffix' => '*.hercules.cloud',
 		'type' => 'PRIVATE',
 		'comments' => [
 		],
@@ -59333,6 +59353,14 @@ return [
 		'comments' => [
 			'Kapsi : https://kapsi.fi',
 			'Submitted by Tomi Juntunen <erani@kapsi.fi>',
+		],
+	],
+	'kgdrop.com' => [
+		'suffix' => 'kgdrop.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Kargocommerce S.A.S. : https://kargodrop.com',
+			'Submitted by Lyonel Pierce <soporte@kargodrop.com>',
 		],
 	],
 	'kdns.fr' => [
@@ -65282,12 +65310,18 @@ return [
 			'Submitted by Ian Streeter <ian@snowplowanalytics.com>',
 		],
 	],
-	'softr.app' => [
-		'suffix' => 'softr.app',
+	'mysoftr.app' => [
+		'suffix' => 'mysoftr.app',
 		'type' => 'PRIVATE',
 		'comments' => [
 			'Softr : https://www.softr.io/',
 			'Submitted by Softr Support <support@softr.io>',
+		],
+	],
+	'softr.app' => [
+		'suffix' => 'softr.app',
+		'type' => 'PRIVATE',
+		'comments' => [
 		],
 	],
 	'mafelo.net' => [
@@ -66426,6 +66460,14 @@ return [
 		'comments' => [
 		],
 	],
+	'xwx.me' => [
+		'suffix' => 'xwx.me',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'TransFur.io : https://www.transfur.io',
+			'Submitted by Aether <furry@org.digital>',
+		],
+	],
 	'*.transurl.be' => [
 		'suffix' => '*.transurl.be',
 		'type' => 'PRIVATE',
@@ -67315,6 +67357,26 @@ return [
 	],
 	'sourcecraft.site' => [
 		'suffix' => 'sourcecraft.site',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'html2site.com' => [
+		'suffix' => 'html2site.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Yave networks : https://yave.net',
+			'Submitted by Yave Networks <support@yave.net>',
+		],
+	],
+	'c-om.kr' => [
+		'suffix' => 'c-om.kr',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'c-om.us' => [
+		'suffix' => 'c-om.us',
 		'type' => 'PRIVATE',
 		'comments' => [
 		],
