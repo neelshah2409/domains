@@ -56388,6 +56388,14 @@ return [
 			'Submitted by Sergio Serrano <psl@flypod.dev>',
 		],
 	],
+	'foundable.app' => [
+		'suffix' => 'foundable.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Foundable : https://foundable.com',
+			'Submitted by Stefan Stoll <security@foundable.com>',
+		],
+	],
 	'e2b.app' => [
 		'suffix' => 'e2b.app',
 		'type' => 'PRIVATE',
@@ -59662,6 +59670,14 @@ return [
 		'comments' => [
 		],
 	],
+	'*.litng.ai' => [
+		'suffix' => '*.litng.ai',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Lightning AI : https://lightning.ai/',
+			'Submitted by David Edey <security@lightning.ai>',
+		],
+	],
 	'linkyard-cloud.ch' => [
 		'suffix' => 'linkyard-cloud.ch',
 		'type' => 'PRIVATE',
@@ -61305,6 +61321,14 @@ return [
 		'comments' => [
 			'Nabu Casa : https://www.nabucasa.com',
 			'Submitted by Paulus Schoutsen <infra@nabucasa.com>',
+		],
+	],
+	'nanou.page' => [
+		'suffix' => 'nanou.page',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'nanou : https://nanou.ai/',
+			'Submitted by Caner Candan <security@nanou.page>',
 		],
 	],
 	'kr.object.fin-ncloudstorage.com' => [
@@ -63219,6 +63243,14 @@ return [
 		'comments' => [
 			'Pley AB : https://www.pley.com/',
 			'Submitted by Henning Pohl <infra@pley.com>',
+		],
+	],
+	'cans.page' => [
+		'suffix' => 'cans.page',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Popcan : https://popcan.app/',
+			'Submitted by Jonas Danila <security@cans.page>',
 		],
 	],
 	'onporter.run' => [
@@ -65189,6 +65221,14 @@ return [
 			'Submitted by Skylar Challand <support@siteleaf.com>',
 		],
 	],
+	'skyscribe.site' => [
+		'suffix' => 'skyscribe.site',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'SkyScribe : https://skyscribe.app/',
+			'Submitted by Anthony Cregan <security@skyscribe.app>',
+		],
+	],
 	'sliplane.app' => [
 		'suffix' => 'sliplane.app',
 		'type' => 'PRIVATE',
@@ -65867,6 +65907,14 @@ return [
 		'comments' => [
 			'Sub 6 Limited : http://www.sub6.com',
 			'Submitted by Dan Miller <dm@sub6.com>',
+		],
+	],
+	'suddn.page' => [
+		'suffix' => 'suddn.page',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Suddn : https://suddn.co',
+			'Submitted by Ugene Gumus <hello@suddn.co>',
 		],
 	],
 	'supabase.co' => [
@@ -66732,6 +66780,14 @@ return [
 		'comments' => [
 		],
 	],
+	'preview.vekrunapp.com' => [
+		'suffix' => 'preview.vekrunapp.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Vekrun : https://vekrunapp.com/',
+			'Submitted by Marko Manojlovic <security@vekrunapp.com>',
+		],
+	],
 	'vercel.app' => [
 		'suffix' => 'vercel.app',
 		'type' => 'PRIVATE',
@@ -66992,6 +67048,32 @@ return [
 		'comments' => [
 			'Western Digital Technologies, Inc : https://www.wdc.com',
 			'Submitted by Jung Jin <jungseok.jin@wdc.com>',
+		],
+	],
+	'editor-canvas.weweb.app' => [
+		'suffix' => 'editor-canvas.weweb.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'WeWeb : https://www.weweb.io/',
+			'Submitted by Adrien GARCIA <production@weweb.io>',
+		],
+	],
+	'editor-canvas-dev.weweb.app' => [
+		'suffix' => 'editor-canvas-dev.weweb.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'production.weweb.app' => [
+		'suffix' => 'production.weweb.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'staging.weweb.app' => [
+		'suffix' => 'staging.weweb.app',
+		'type' => 'PRIVATE',
+		'comments' => [
 		],
 	],
 	'box.ca' => [
