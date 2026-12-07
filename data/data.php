@@ -52904,14 +52904,32 @@ return [
 			'Submitted by DNSHE Team <support@dnshe.com>',
 		],
 	],
+	'bot.cd' => [
+		'suffix' => 'bot.cd',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
 	'cc.cd' => [
 		'suffix' => 'cc.cd',
 		'type' => 'PRIVATE',
 		'comments' => [
 		],
 	],
+	'l.cd' => [
+		'suffix' => 'l.cd',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
 	'us.ci' => [
 		'suffix' => 'us.ci',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'bbroot.com' => [
+		'suffix' => 'bbroot.com',
 		'type' => 'PRIVATE',
 		'comments' => [
 		],
@@ -62960,9 +62978,17 @@ return [
 		'suffix' => 'can.re',
 		'type' => 'PRIVATE',
 		'comments' => [
-			'OsSav Technology Ltd. : https://ossav.com/',
-			'Submitted by OsSav Technology Ltd. <support@ossav.com>',
-			'https://nic.can.re',
+			'Osbil Technology Ltd. : https://www.yoncu.com/',
+			'https://nic.can.re/',
+			'https://nic.var.re/',
+			'https://nic.var.re/en/policies',
+			'Submitted by Yoncu Bilisim Cozumleri <destek@yoncu.com>',
+		],
+	],
+	'var.re' => [
+		'suffix' => 'var.re',
+		'type' => 'PRIVATE',
+		'comments' => [
 		],
 	],
 	'authgear-staging.com' => [
