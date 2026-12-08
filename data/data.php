@@ -44768,12 +44768,28 @@ return [
 		'comments' => [
 		],
 	],
+	'getadri.app' => [
+		'suffix' => 'getadri.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Adri AI : https://getadri.ai',
+			'Submitted by Adri AI Security <security@getadri.app>',
+		],
+	],
 	'africa.com' => [
 		'suffix' => 'africa.com',
 		'type' => 'PRIVATE',
 		'comments' => [
 			'Africa.com Web Solutions Ltd : https://registry.africa.com',
 			'Submitted by Gavin Brown <gavin.brown@centralnic.com>',
+		],
+	],
+	'agent37.app' => [
+		'suffix' => 'agent37.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Agent37 : https://www.agent37.com/',
+			'Submitted by Vishnu Krishnaprasad <security@agent37.app>',
 		],
 	],
 	'agental.site' => [
@@ -50504,6 +50520,14 @@ return [
 		'comments' => [
 		],
 	],
+	'onamp.dev' => [
+		'suffix' => 'onamp.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Amp Frontier Corporation : https://ampcode.com/',
+			'Submitted by Quinn Slack <security@ampcode.com>',
+		],
+	],
 	'opentunnel.xyz' => [
 		'suffix' => 'opentunnel.xyz',
 		'type' => 'PRIVATE',
@@ -52133,6 +52157,14 @@ return [
 		'suffix' => 'preview.csb.app',
 		'type' => 'PRIVATE',
 		'comments' => [
+		],
+	],
+	'codigate.app' => [
+		'suffix' => 'codigate.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Codicon : https://codigate.nl',
+			'Submitted by Codigate security team <security@codigate.nl>',
 		],
 	],
 	'co.nl' => [
@@ -58422,6 +58454,14 @@ return [
 		'comments' => [
 			'Infusion : https://infusion.cloud',
 			'Submitted by Ana Pessoa <suporte@infusion.cloud>',
+		],
+	],
+	'int.yt' => [
+		'suffix' => 'int.yt',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Intent : https://www.int.yt/',
+			'Submitted by Intent Team <admin@int.yt>',
 		],
 	],
 	'ac.leg.br' => [
@@ -65127,6 +65167,14 @@ return [
 			'Submitted by Nyoom <admin@sheezy.art>',
 		],
 	],
+	'shipo.dev' => [
+		'suffix' => 'shipo.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Shipo : https://shipo.sh',
+			'Submitted by Shipo Security <security@shipo.sh>',
+		],
+	],
 	'shipstatic.com' => [
 		'suffix' => 'shipstatic.com',
 		'type' => 'PRIVATE',
@@ -67068,6 +67116,14 @@ return [
 			'Submitted by Merlin Glander <hostmaster@webwaddle.com>',
 		],
 	],
+	'wwxx.uk' => [
+		'suffix' => 'wwxx.uk',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'WENTIAN : https://wwxx.uk',
+			'Submitted by WENTIAN maintainers <admin@wwxx.uk>',
+		],
+	],
 	'remotewd.com' => [
 		'suffix' => 'remotewd.com',
 		'type' => 'PRIVATE',
@@ -67647,6 +67703,14 @@ return [
 		'comments' => [
 			'ZoneABC : https://zoneabc.net',
 			'Submitted by ZoneABC Team <support@zoneabc.net>',
+		],
+	],
+	'zz.ac' => [
+		'suffix' => 'zz.ac',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'ZZ.NIC: https://nic.zz.ac/',
+			'Submitted by ZZ.NIC Team <nic@zz.ac>',
 		],
 	],
 	'zzo.kr' => [
