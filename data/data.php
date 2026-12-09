@@ -52392,6 +52392,14 @@ return [
 			'Submitted by Ales Krajnik <ales.krajnik@craynic.com>',
 		],
 	],
+	'ctfd.io' => [
+		'suffix' => 'ctfd.io',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'CTFd : https://ctfd.io/',
+			'Submitted by CTFd LLC Support <support@ctfd.io>',
+		],
+	],
 	'crbts.app' => [
 		'suffix' => 'crbts.app',
 		'type' => 'PRIVATE',
@@ -56474,6 +56482,12 @@ return [
 		'comments' => [
 		],
 	],
+	'frmr.build' => [
+		'suffix' => 'frmr.build',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
 	'framercanvas.com' => [
 		'suffix' => 'framercanvas.com',
 		'type' => 'PRIVATE',
@@ -56486,6 +56500,12 @@ return [
 		'comments' => [
 		],
 	],
+	'frmr.link' => [
+		'suffix' => 'frmr.link',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
 	'framer.media' => [
 		'suffix' => 'framer.media',
 		'type' => 'PRIVATE',
@@ -56494,6 +56514,12 @@ return [
 	],
 	'framer.photos' => [
 		'suffix' => 'framer.photos',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'frmr.run' => [
+		'suffix' => 'frmr.run',
 		'type' => 'PRIVATE',
 		'comments' => [
 		],
@@ -59568,6 +59594,14 @@ return [
 			'Submitted by Kristiyan Tachev <security@lambforge.com>',
 		],
 	],
+	'lancert.dev' => [
+		'suffix' => 'lancert.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Lancert : https://lancert.dev/',
+			'Submitted by Luca <publicsuffixlist@lancert.dev>',
+		],
+	],
 	'shiptoday.app' => [
 		'suffix' => 'shiptoday.app',
 		'type' => 'PRIVATE',
@@ -61151,6 +61185,20 @@ return [
 	],
 	'miren.systems' => [
 		'suffix' => 'miren.systems',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'apps.mistral.run' => [
+		'suffix' => 'apps.mistral.run',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Mistral AI : https://mistral.ai',
+			'Submitted by Christian Guy <public@mistral.run>',
+		],
+	],
+	'cloud.mistral.run' => [
+		'suffix' => 'cloud.mistral.run',
 		'type' => 'PRIVATE',
 		'comments' => [
 		],
