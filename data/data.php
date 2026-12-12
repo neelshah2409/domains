@@ -50934,6 +50934,14 @@ return [
 		'comments' => [
 		],
 	],
+	'frame.awenusercontent.com' => [
+		'suffix' => 'frame.awenusercontent.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Awen : https://www.awen.ai',
+			'Submitted by Paul-Louis Bautes <security@awen.ai>',
+		],
+	],
 	'ecommerce-shop.pl' => [
 		'suffix' => 'ecommerce-shop.pl',
 		'type' => 'PRIVATE',
@@ -52250,6 +52258,18 @@ return [
 		'comments' => [
 		],
 	],
+	'ap-southeast-2.convex.cloud' => [
+		'suffix' => 'ap-southeast-2.convex.cloud',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'ca-central-1.convex.cloud' => [
+		'suffix' => 'ca-central-1.convex.cloud',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
 	'eu-west-1.convex.cloud' => [
 		'suffix' => 'eu-west-1.convex.cloud',
 		'type' => 'PRIVATE',
@@ -52264,6 +52284,18 @@ return [
 	],
 	'convex.site' => [
 		'suffix' => 'convex.site',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'ap-southeast-2.convex.site' => [
+		'suffix' => 'ap-southeast-2.convex.site',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'ca-central-1.convex.site' => [
+		'suffix' => 'ca-central-1.convex.site',
 		'type' => 'PRIVATE',
 		'comments' => [
 		],
@@ -52390,6 +52422,14 @@ return [
 		'comments' => [
 			'Craynic, s.r.o. : http://www.craynic.com/',
 			'Submitted by Ales Krajnik <ales.krajnik@craynic.com>',
+		],
+	],
+	'hosting.agentlab.run' => [
+		'suffix' => 'hosting.agentlab.run',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Crescendo Lab : https://agentlab.cresclab.com/',
+			'Submitted by Crescendo Lab Security <security@agentlab.run>',
 		],
 	],
 	'ctfd.io' => [
@@ -56642,12 +56682,18 @@ return [
 			'Submitted by Daniel A. Maierhofer <vorstand@funkfeuer.at>',
 		],
 	],
-	'fusebase.site' => [
-		'suffix' => 'fusebase.site',
+	'thefusebase.app' => [
+		'suffix' => 'thefusebase.app',
 		'type' => 'PRIVATE',
 		'comments' => [
 			'FuseBase : https://thefusebase.com/',
 			'Submitted by FuseBase <contact@thefusebase.com>',
+		],
+	],
+	'fusebase.site' => [
+		'suffix' => 'fusebase.site',
+		'type' => 'PRIVATE',
+		'comments' => [
 		],
 	],
 	'daemon.asia' => [
@@ -58035,6 +58081,20 @@ return [
 	],
 	'hercules-dev.com' => [
 		'suffix' => 'hercules-dev.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'is.here.io' => [
+		'suffix' => 'is.here.io',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Here Enterprise Inc. : https://www.here.io/',
+			'Submitted by Here Enterprise Inc. <devops@here.io>',
+		],
+	],
+	'here-apps.io' => [
+		'suffix' => 'here-apps.io',
 		'type' => 'PRIVATE',
 		'comments' => [
 		],
@@ -59602,6 +59662,38 @@ return [
 			'Submitted by Luca <publicsuffixlist@lancert.dev>',
 		],
 	],
+	'smithbox.dev' => [
+		'suffix' => 'smithbox.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'LangChain, Inc. : https://www.langchain.com',
+			'Submitted by LangChain Security <security@langchain.dev>',
+		],
+	],
+	'apac.smithbox.dev' => [
+		'suffix' => 'apac.smithbox.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'aws.smithbox.dev' => [
+		'suffix' => 'aws.smithbox.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'azure.smithbox.dev' => [
+		'suffix' => 'azure.smithbox.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'eu.smithbox.dev' => [
+		'suffix' => 'eu.smithbox.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
 	'shiptoday.app' => [
 		'suffix' => 'shiptoday.app',
 		'type' => 'PRIVATE',
@@ -60218,6 +60310,14 @@ return [
 		'suffix' => 'barsyonline.co.uk',
 		'type' => 'PRIVATE',
 		'comments' => [
+		],
+	],
+	'lumi.ing' => [
+		'suffix' => 'lumi.ing',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Lumi : https://lumi.new',
+			'Submitted by Lumi Security <security@lumi.ing>',
 		],
 	],
 	'*.lutrausercontent.com' => [
@@ -61325,6 +61425,14 @@ return [
 		'comments' => [
 		],
 	],
+	'mydoo.page' => [
+		'suffix' => 'mydoo.page',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Mydoo : https://mydoo.ai',
+			'Submitted by Mydoo <young@mydoo.ai>',
+		],
+	],
 	'my.be' => [
 		'suffix' => 'my.be',
 		'type' => 'PRIVATE',
@@ -61687,6 +61795,14 @@ return [
 		'comments' => [
 			'Neo : https://www.neo.space',
 			'Submitted by Ankit Kulkarni <devops@co.site>',
+		],
+	],
+	'neolo.app' => [
+		'suffix' => 'neolo.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Neolo : https://www.neolo.com',
+			'Submitted by Neolo <dominios@neolo.com>',
 		],
 	],
 	'cloud.nospamproxy.com' => [
@@ -64655,6 +64771,14 @@ return [
 		'comments' => [
 		],
 	],
+	'*.sbox.sh' => [
+		'suffix' => '*.sbox.sh',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Sandbox.sh : https://sandbox.sh',
+			'Submitted by Easypanel Security <security@sbox.sh>',
+		],
+	],
 	'sandcats.io' => [
 		'suffix' => 'sandcats.io',
 		'type' => 'PRIVATE',
@@ -65570,6 +65694,14 @@ return [
 		'suffix' => 'nx.gw',
 		'type' => 'PRIVATE',
 		'comments' => [
+		],
+	],
+	'on.spaceapp.dev' => [
+		'suffix' => 'on.spaceapp.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'SpaceApp : https://spaceapp.dev',
+			'Submitted by SpaceApp Security <security@spaceapp.dev>',
 		],
 	],
 	'*.apps.grok.bot' => [
@@ -66858,6 +66990,14 @@ return [
 			'Submitted by Marcin <dns@ath.bielsko.pl>',
 		],
 	],
+	'unrent.page' => [
+		'suffix' => 'unrent.page',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Unrent : https://unrent.dev',
+			'Submitted by Unrent <security@mail.unrent.dev>',
+		],
+	],
 	'urown.cloud' => [
 		'suffix' => 'urown.cloud',
 		'type' => 'PRIVATE',
@@ -66960,6 +67100,26 @@ return [
 		'comments' => [
 			'VeryPositive SIA : http://very.lv',
 			'Submitted by Danko Aleksejevs <danko@very.lv>',
+		],
+	],
+	'vesence.app' => [
+		'suffix' => 'vesence.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Vesence AB : https://www.vesence.com/',
+			'Submitted by Henrik Hansson <security@vesence.app>',
+		],
+	],
+	'eu.vesence.app' => [
+		'suffix' => 'eu.vesence.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'us.vesence.app' => [
+		'suffix' => 'us.vesence.app',
+		'type' => 'PRIVATE',
+		'comments' => [
 		],
 	],
 	'vibekit.page' => [
@@ -67376,6 +67536,14 @@ return [
 			'Submitted by Julia Evans <julia@wizardzines.com>',
 		],
 	],
+	'wolkie.dev' => [
+		'suffix' => 'wolkie.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Wolkie : https://wolkie.app',
+			'Submitted by Wolkie Security <security@wolkie.app>',
+		],
+	],
 	'woltlab-demo.com' => [
 		'suffix' => 'woltlab-demo.com',
 		'type' => 'PRIVATE',
@@ -67607,6 +67775,14 @@ return [
 		'comments' => [
 			'Yola : https://www.yola.com/',
 			'Submitted by Stefano Rivera <stefano@yola.com>',
+		],
+	],
+	'usercontent.me' => [
+		'suffix' => 'usercontent.me',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Yumankind OÜ : https://yumankind.com',
+			'Submitted by Yumankind Security <security@usercontent.me>',
 		],
 	],
 	'loc.cc' => [
