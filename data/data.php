@@ -55169,6 +55169,14 @@ return [
 		'comments' => [
 		],
 	],
+	'ee.cd' => [
+		'suffix' => 'ee.cd',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Ee.cd : https://nic.eecd.cc/',
+			'Submitted by Technarty Operations Team <support@ee.cd>',
+		],
+	],
 	'ipdisk.co.kr' => [
 		'suffix' => 'ipdisk.co.kr',
 		'type' => 'PRIVATE',
