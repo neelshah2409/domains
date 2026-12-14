@@ -62819,12 +62819,6 @@ return [
 		'comments' => [
 		],
 	],
-	'ntdll.top' => [
-		'suffix' => 'ntdll.top',
-		'type' => 'PRIVATE',
-		'comments' => [
-		],
-	],
 	'freeddns.us' => [
 		'suffix' => 'freeddns.us',
 		'type' => 'PRIVATE',
