@@ -44938,6 +44938,14 @@ return [
 		'comments' => [
 		],
 	],
+	'onakuru.app' => [
+		'suffix' => 'onakuru.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Akuru Pty Ltd : https://onakuru.app/',
+			'Submitted by Akuru Security Team <security@onakuru.app>',
+		],
+	],
 	'barsy.ca' => [
 		'suffix' => 'barsy.ca',
 		'type' => 'PRIVATE',
@@ -50520,6 +50528,14 @@ return [
 		'comments' => [
 		],
 	],
+	'withamp.app' => [
+		'suffix' => 'withamp.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Amp : https://app.withamp.dev/',
+			'Submitted by Amp <security@withamp.dev>',
+		],
+	],
 	'onamp.dev' => [
 		'suffix' => 'onamp.dev',
 		'type' => 'PRIVATE',
@@ -52109,6 +52125,14 @@ return [
 		'comments' => [
 			'co.com Registry, LLC : https://registry.co.com',
 			'Submitted by Gavin Brown <gavin.brown@centralnic.com>',
+		],
+	],
+	'codara.cloud' => [
+		'suffix' => 'codara.cloud',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Codara Solutions SL : https://codaracloud.com/',
+			'Submitted by Codara Cloud Team <cloud@codaracloud.com>',
 		],
 	],
 	'sch.ac' => [
@@ -59309,12 +59333,6 @@ return [
 		'comments' => [
 		],
 	],
-	'mircloud.ru' => [
-		'suffix' => 'mircloud.ru',
-		'type' => 'PRIVATE',
-		'comments' => [
-		],
-	],
 	'enscaled.sg' => [
 		'suffix' => 'enscaled.sg',
 		'type' => 'PRIVATE',
@@ -59744,6 +59762,20 @@ return [
 	],
 	'*.eth.link' => [
 		'suffix' => '*.eth.link',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'layerbase.tech' => [
+		'suffix' => 'layerbase.tech',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Layerbase, LLC : https://layerbase.com',
+			'Submitted by Layerbase Operations <ops@layerbase.com>',
+		],
+	],
+	'app.layerbase.tech' => [
+		'suffix' => 'app.layerbase.tech',
 		'type' => 'PRIVATE',
 		'comments' => [
 		],
@@ -60496,6 +60528,14 @@ return [
 		'suffix' => 'medusajs.site',
 		'type' => 'PRIVATE',
 		'comments' => [
+		],
+	],
+	'meetsurge.page' => [
+		'suffix' => 'meetsurge.page',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'meetsurge (Optimize Media LLC) : https://meetsurge.io',
+			'Submitted by meetsurge Security <security@meetsurge.page>',
 		],
 	],
 	'miniserver.com' => [
@@ -65429,38 +65469,6 @@ return [
 			'Submitted by Oliver Graebner <security@mo-siemens.io>',
 		],
 	],
-	'1kapp.com' => [
-		'suffix' => '1kapp.com',
-		'type' => 'PRIVATE',
-		'comments' => [
-			'SinaAppEngine : http://sae.sina.com.cn/',
-			'Submitted by SinaAppEngine <saesupport@sinacloud.com>',
-		],
-	],
-	'appchizi.com' => [
-		'suffix' => 'appchizi.com',
-		'type' => 'PRIVATE',
-		'comments' => [
-		],
-	],
-	'applinzi.com' => [
-		'suffix' => 'applinzi.com',
-		'type' => 'PRIVATE',
-		'comments' => [
-		],
-	],
-	'sinaapp.com' => [
-		'suffix' => 'sinaapp.com',
-		'type' => 'PRIVATE',
-		'comments' => [
-		],
-	],
-	'vipsinaapp.com' => [
-		'suffix' => 'vipsinaapp.com',
-		'type' => 'PRIVATE',
-		'comments' => [
-		],
-	],
 	'siteleaf.net' => [
 		'suffix' => 'siteleaf.net',
 		'type' => 'PRIVATE',
@@ -65981,6 +65989,14 @@ return [
 		'comments' => [
 			'statichost.eu : https://www.statichost.eu',
 			'Submitted by Eric Selin <admin@statichost.eu>',
+		],
+	],
+	'statikcms.app' => [
+		'suffix' => 'statikcms.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'StatikCMS : https://statikcms.com',
+			'Submitted by Zonayed Ahmed <security@statikcms.app>',
 		],
 	],
 	'feedback.ac' => [
@@ -67000,6 +67016,12 @@ return [
 			'Submitted by Unrent <security@mail.unrent.dev>',
 		],
 	],
+	'tun.unrent.page' => [
+		'suffix' => 'tun.unrent.page',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
 	'urown.cloud' => [
 		'suffix' => 'urown.cloud',
 		'type' => 'PRIVATE',
@@ -67326,12 +67348,18 @@ return [
 			'Submitted by Merlin Glander <hostmaster@webwaddle.com>',
 		],
 	],
-	'wwxx.uk' => [
-		'suffix' => 'wwxx.uk',
+	'kk5.uk' => [
+		'suffix' => 'kk5.uk',
 		'type' => 'PRIVATE',
 		'comments' => [
 			'WENTIAN : https://wwxx.uk',
 			'Submitted by WENTIAN maintainers <admin@wwxx.uk>',
+		],
+	],
+	'wwxx.uk' => [
+		'suffix' => 'wwxx.uk',
+		'type' => 'PRIVATE',
+		'comments' => [
 		],
 	],
 	'remotewd.com' => [
@@ -67709,12 +67737,18 @@ return [
 			'Submitted by Echo <admin@xtool.com>',
 		],
 	],
-	'*.xver.run' => [
-		'suffix' => '*.xver.run',
+	'bkk1.xverstorage.com' => [
+		'suffix' => 'bkk1.xverstorage.com',
 		'type' => 'PRIVATE',
 		'comments' => [
 			'XVer Cloud : https://xver.cloud',
 			'Submitted by XVer Cloud <admin@xver.cloud>',
+		],
+	],
+	'*.xver.run' => [
+		'suffix' => '*.xver.run',
+		'type' => 'PRIVATE',
+		'comments' => [
 		],
 	],
 	'yandexcloud.net' => [
@@ -67915,12 +67949,6 @@ return [
 		'comments' => [
 			'Zone.ID: https://zone.id',
 			'Submitted by Gx1.org <security@gx1.org>',
-		],
-	],
-	'nett.to' => [
-		'suffix' => 'nett.to',
-		'type' => 'PRIVATE',
-		'comments' => [
 		],
 	],
 	'zabc.net' => [
