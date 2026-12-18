@@ -67224,14 +67224,6 @@ return [
 			'Submitted by Niels Maumenee <storage@vultr.com>',
 		],
 	],
-	'wafflecell.com' => [
-		'suffix' => 'wafflecell.com',
-		'type' => 'PRIVATE',
-		'comments' => [
-			'Waffle Computer Inc., Ltd. : https://docs.waffleinfo.com',
-			'Submitted by Masayuki Note <masa@blade.wafflecell.com>',
-		],
-	],
 	'wal.app' => [
 		'suffix' => 'wal.app',
 		'type' => 'PRIVATE',
