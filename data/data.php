@@ -52472,6 +52472,14 @@ return [
 			'Submitted by Curia <psl@crbts.app>',
 		],
 	],
+	'cutveysites.com' => [
+		'suffix' => 'cutveysites.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Cutvey LLC : https://cutveysites.com/',
+			'Submitted by Vipul Bindra <contact@cutvey.com>',
+		],
+	],
 	'cfolks.pl' => [
 		'suffix' => 'cfolks.pl',
 		'type' => 'PRIVATE',
@@ -59972,12 +59980,28 @@ return [
 		'comments' => [
 		],
 	],
+	'liveme.page' => [
+		'suffix' => 'liveme.page',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'liveme : https://liveme.dev/',
+			'Submitted by liveme Security <security@liveme.page>',
+		],
+	],
 	'*.user.localcert.dev' => [
 		'suffix' => '*.user.localcert.dev',
 		'type' => 'PRIVATE',
 		'comments' => [
 			'Localcert : https://localcert.dev',
 			'Submitted by Lann Martin <security@localcert.dev>',
+		],
+	],
+	'localhost.cc' => [
+		'suffix' => 'localhost.cc',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'localhost.cc : https://localhost.cc/',
+			'Submitted by localhost.cc Team <security@localhost.cc>',
 		],
 	],
 	'localtonet.com' => [
@@ -60466,6 +60490,14 @@ return [
 		'comments' => [
 			'May First - People Link : https://mayfirst.org/',
 			'Submitted by Jamie McClelland <info@mayfirst.org>',
+		],
+	],
+	'mazeusercontent.co' => [
+		'suffix' => 'mazeusercontent.co',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Maze : https://maze.co/',
+			'Submitted by Karl Hepler <sre@maze.design>',
 		],
 	],
 	'mcdir.me' => [
@@ -63061,6 +63093,14 @@ return [
 		'comments' => [
 		],
 	],
+	'one9x.app' => [
+		'suffix' => 'one9x.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'One9x : https://one9x.com',
+			'Submitted by Raman Kumar <security@one9x.com>',
+		],
+	],
 	'onid.ca' => [
 		'suffix' => 'onid.ca',
 		'type' => 'PRIVATE',
@@ -63349,6 +63389,14 @@ return [
 		'comments' => [
 		],
 	],
+	'path.build' => [
+		'suffix' => 'path.build',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Path Systems : https://path.dev/',
+			'Submitted by Nagaraj <psl@path.dev>',
+		],
+	],
 	'*.paywhirl.com' => [
 		'suffix' => '*.paywhirl.com',
 		'type' => 'PRIVATE',
@@ -63515,6 +63563,14 @@ return [
 		'comments' => [
 			'Pley AB : https://www.pley.com/',
 			'Submitted by Henning Pohl <infra@pley.com>',
+		],
+	],
+	'plurabase.app' => [
+		'suffix' => 'plurabase.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Plurabase : https://plurabase.com/',
+			'Submitted by Plurabase Security <abuse@plurabase.com>',
 		],
 	],
 	'cans.page' => [
@@ -64189,6 +64245,14 @@ return [
 		'comments' => [
 			'Retool : https://retool.com',
 			'Submitted by Andrew Guan <security@retool.com>',
+		],
+	],
+	'rigaway.app' => [
+		'suffix' => 'rigaway.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Rigaway : https://rigaway.com/',
+			'Submitted by Rigaway <security@rigaway.com>',
 		],
 	],
 	'itcouldbewor.se' => [
@@ -66902,6 +66966,14 @@ return [
 		'comments' => [
 			'UK Intis Telecom LTD : https://it.com',
 			'Submitted by ITComdomains <to@it.com>',
+		],
+	],
+	'uk.app' => [
+		'suffix' => 'uk.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'uk.app : https://uk.app',
+			'Submitted by adminukapp <hostmaster@uk.app>',
 		],
 	],
 	'umso.co' => [
