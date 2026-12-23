@@ -50544,6 +50544,14 @@ return [
 			'Submitted by Quinn Slack <security@ampcode.com>',
 		],
 	],
+	'amp.pr' => [
+		'suffix' => 'amp.pr',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'amp.pr : https://amp.pr',
+			'Submitted by adminamppr <hostmaster@amp.pr>',
+		],
+	],
 	'opentunnel.xyz' => [
 		'suffix' => 'opentunnel.xyz',
 		'type' => 'PRIVATE',
@@ -52096,6 +52104,14 @@ return [
 			'Submitted by Patrick Nielsen <patrick@clovyr.io>',
 		],
 	],
+	'clusterz.app' => [
+		'suffix' => 'clusterz.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Clusterz : https://clusterz.eu',
+			'Submitted by Frank Mogbuk <contact@clusterz.eu>',
+		],
+	],
 	'cnpy.gdn' => [
 		'suffix' => 'cnpy.gdn',
 		'type' => 'PRIVATE',
@@ -52430,6 +52446,14 @@ return [
 		'suffix' => 'static-access.net',
 		'type' => 'PRIVATE',
 		'comments' => [
+		],
+	],
+	'merka.space' => [
+		'suffix' => 'merka.space',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Cosmic Rocks Ltd. : https://merka.space',
+			'Submitted by Cosmic Rocks Security <security@merka.space>',
 		],
 	],
 	'craft.me' => [
@@ -55147,6 +55171,14 @@ return [
 			'Submitted by Vladimir Dudr <info@e4you.cz>',
 		],
 	],
+	'apps.arraylake.app' => [
+		'suffix' => 'apps.arraylake.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Earthmover : https://earthmover.io',
+			'Submitted by Samantha Hughes <security@earthmover.io>',
+		],
+	],
 	'easypanel.app' => [
 		'suffix' => 'easypanel.app',
 		'type' => 'PRIVATE',
@@ -56690,12 +56722,26 @@ return [
 		'comments' => [
 		],
 	],
+	'nl0.net' => [
+		'suffix' => 'nl0.net',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
 	'freemyip.com' => [
 		'suffix' => 'freemyip.com',
 		'type' => 'PRIVATE',
 		'comments' => [
 			'freemyip.com : https://freemyip.com',
 			'Submitted by Cadence <contact@freemyip.com>',
+		],
+	],
+	'tz.kg' => [
+		'suffix' => 'tz.kg',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'FreeTZ : https://nic.tz.kg/',
+			'Submitted by FreeTZ Operations Team <admin@tz.kg>',
 		],
 	],
 	'freshasite.com' => [
@@ -57052,6 +57098,14 @@ return [
 		'comments' => [
 			'GitLab, Inc. : https://about.gitlab.com/',
 			'Submitted by Alex Hanselka <alex@gitlab.com>',
+		],
+	],
+	'gitmoap.page' => [
+		'suffix' => 'gitmoap.page',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Gitmoap : https://gitmoap.com/',
+			'Submitted by Kevin De Notariis <security@gitmoap.com>',
 		],
 	],
 	'gitpage.si' => [
@@ -58353,6 +58407,14 @@ return [
 		'comments' => [
 		],
 	],
+	'hostilo.page' => [
+		'suffix' => 'hostilo.page',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Hostilo : https://hostilo.app/',
+			'Submitted by Hostilo Abuse Team <abuse@hostilo.page>',
+		],
+	],
 	'hstgr.cloud' => [
 		'suffix' => 'hstgr.cloud',
 		'type' => 'PRIVATE',
@@ -58887,6 +58949,44 @@ return [
 		'comments' => [
 			'IPiFony Systems, Inc. : https://www.ipifony.com/',
 			'Submitted by Matthew Hardeman <mhardeman@ipifony.com>',
+		],
+	],
+	'preview.xmit.co' => [
+		'suffix' => 'preview.xmit.co',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Ipso Machina : https://ipsomachina.com/',
+			'Submitted by Pierre Carrier <contact@ipsomachina.com>',
+		],
+	],
+	'xmit.dev' => [
+		'suffix' => 'xmit.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'madethis.site' => [
+		'suffix' => 'madethis.site',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'srv.us' => [
+		'suffix' => 'srv.us',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'gh.srv.us' => [
+		'suffix' => 'gh.srv.us',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'gl.srv.us' => [
+		'suffix' => 'gl.srv.us',
+		'type' => 'PRIVATE',
+		'comments' => [
 		],
 	],
 	'home64.de' => [
@@ -59597,6 +59697,14 @@ return [
 		'comments' => [
 		],
 	],
+	'runkeg.dev' => [
+		'suffix' => 'runkeg.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Keg Cloud : https://runkeg.com/keg-cloud.html',
+			'Submitted by Rahul Trikha <contact@runkeg.com>',
+		],
+	],
 	'ae.kg' => [
 		'suffix' => 'ae.kg',
 		'type' => 'PRIVATE',
@@ -59639,6 +59747,14 @@ return [
 		'suffix' => 'uni5.net',
 		'type' => 'PRIVATE',
 		'comments' => [
+		],
+	],
+	'kleap.io' => [
+		'suffix' => 'kleap.io',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Kleap Technologies SA : https://kleap.co',
+			'Submitted by Eliott Dupuy <security@kleap.io>',
 		],
 	],
 	'kliv.site' => [
@@ -60104,6 +60220,20 @@ return [
 			'Submitted by Loop32 Ltd <admin@loop32.com>',
 		],
 	],
+	'louped.dev' => [
+		'suffix' => 'louped.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Louped : https://louped.ai',
+			'Submitted by Tony Seets <security@louped.page>',
+		],
+	],
+	'louped.page' => [
+		'suffix' => 'louped.page',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
 	'lovable.app' => [
 		'suffix' => 'lovable.app',
 		'type' => 'PRIVATE',
@@ -60458,6 +60588,14 @@ return [
 		'comments' => [
 		],
 	],
+	'onmajoriso.com' => [
+		'suffix' => 'onmajoriso.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'MAJORISO Inc. : https://www.majoriso.com/',
+			'Submitted by MAJORISO Security <security@onmajoriso.com>',
+		],
+	],
 	'matlab.cloud' => [
 		'suffix' => 'matlab.cloud',
 		'type' => 'PRIVATE',
@@ -60664,6 +60802,14 @@ return [
 		'suffix' => 'eu.meteorapp.com',
 		'type' => 'PRIVATE',
 		'comments' => [
+		],
+	],
+	'meticulous-preview.app' => [
+		'suffix' => 'meticulous-preview.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Meticulous : https://www.meticulous.ai',
+			'Submitted by Meticulous Support Team <support@meticulous.ai>',
 		],
 	],
 	'co.pl' => [
@@ -61355,6 +61501,14 @@ return [
 			'Submitted by Robert Böttinger <r@minion.systems>',
 		],
 	],
+	'miovisionusercontent.com' => [
+		'suffix' => 'miovisionusercontent.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Miovision : https://miovision.com/',
+			'Submitted by Miovision Security <security@miovisionusercontent.com>',
+		],
+	],
 	'miren.app' => [
 		'suffix' => 'miren.app',
 		'type' => 'PRIVATE',
@@ -61615,6 +61769,14 @@ return [
 		'comments' => [
 			'Nabu Casa : https://www.nabucasa.com',
 			'Submitted by Paulus Schoutsen <infra@nabucasa.com>',
+		],
+	],
+	'ndjp.net' => [
+		'suffix' => 'ndjp.net',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'NAKN Internet : https://nakn.jp',
+			'Submitted by NAKN Internet <security@nakn.jp>',
 		],
 	],
 	'nanou.page' => [
@@ -63171,12 +63333,18 @@ return [
 			'Submitted by Sven Marnach <sven@opencraft.com>',
 		],
 	],
-	'16-b.it' => [
-		'suffix' => '16-b.it',
+	'co.cv' => [
+		'suffix' => 'co.cv',
 		'type' => 'PRIVATE',
 		'comments' => [
 			'OpenHost : https://registry.openhost.uk',
 			'Submitted by OpenHost Registry Team <support@openhost.uk>',
+		],
+	],
+	'16-b.it' => [
+		'suffix' => '16-b.it',
+		'type' => 'PRIVATE',
+		'comments' => [
 		],
 	],
 	'32-b.it' => [
@@ -63187,6 +63355,12 @@ return [
 	],
 	'64-b.it' => [
 		'suffix' => '64-b.it',
+		'type' => 'PRIVATE',
+		'comments' => [
+		],
+	],
+	'pride.moe' => [
+		'suffix' => 'pride.moe',
 		'type' => 'PRIVATE',
 		'comments' => [
 		],
@@ -63405,44 +63579,6 @@ return [
 			'Submitted by Daniel Netzer <dan@paywhirl.com>',
 		],
 	],
-	'*.xmit.co' => [
-		'suffix' => '*.xmit.co',
-		'type' => 'PRIVATE',
-		'comments' => [
-			'pcarrier.ca Software Inc : https://pcarrier.ca/',
-			'Submitted by Pierre Carrier <pc@rrier.ca>',
-		],
-	],
-	'xmit.dev' => [
-		'suffix' => 'xmit.dev',
-		'type' => 'PRIVATE',
-		'comments' => [
-		],
-	],
-	'madethis.site' => [
-		'suffix' => 'madethis.site',
-		'type' => 'PRIVATE',
-		'comments' => [
-		],
-	],
-	'srv.us' => [
-		'suffix' => 'srv.us',
-		'type' => 'PRIVATE',
-		'comments' => [
-		],
-	],
-	'gh.srv.us' => [
-		'suffix' => 'gh.srv.us',
-		'type' => 'PRIVATE',
-		'comments' => [
-		],
-	],
-	'gl.srv.us' => [
-		'suffix' => 'gl.srv.us',
-		'type' => 'PRIVATE',
-		'comments' => [
-		],
-	],
 	'pdaspace.cz' => [
 		'suffix' => 'pdaspace.cz',
 		'type' => 'PRIVATE',
@@ -63467,12 +63603,18 @@ return [
 			'Submitted by Alec Xiang <security@perplexity.ai>',
 		],
 	],
-	'phronusercontent.com' => [
-		'suffix' => 'phronusercontent.com',
+	'phronsandbox.com' => [
+		'suffix' => 'phronsandbox.com',
 		'type' => 'PRIVATE',
 		'comments' => [
 			'Phron : https://phron.net',
 			'Submitted by Phron Security <security@phron.net>',
+		],
+	],
+	'phronusercontent.com' => [
+		'suffix' => 'phronusercontent.com',
+		'type' => 'PRIVATE',
+		'comments' => [
 		],
 	],
 	'forgeblocks.com' => [
@@ -65271,14 +65413,6 @@ return [
 		'comments' => [
 		],
 	],
-	'scrysec.com' => [
-		'suffix' => 'scrysec.com',
-		'type' => 'PRIVATE',
-		'comments' => [
-			'Scry Security : http://www.scrysec.com',
-			'Submitted by Shante Adam <shante@skyhat.io>',
-		],
-	],
 	'client.scrypted.io' => [
 		'suffix' => 'client.scrypted.io',
 		'type' => 'PRIVATE',
@@ -65531,6 +65665,14 @@ return [
 		'comments' => [
 			'Siemens Mobility GmbH',
 			'Submitted by Oliver Graebner <security@mo-siemens.io>',
+		],
+	],
+	'simularbox.app' => [
+		'suffix' => 'simularbox.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Simular : https://simular.ai',
+			'Submitted by Simular Security <security@simularbox.app>',
 		],
 	],
 	'siteleaf.net' => [
@@ -66022,6 +66164,14 @@ return [
 		'suffix' => 'indevs.in',
 		'type' => 'PRIVATE',
 		'comments' => [
+		],
+	],
+	'onstacks.site' => [
+		'suffix' => 'onstacks.site',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Stacks : https://stacks.design',
+			'Submitted by Jason Rai <security@onstacks.site>',
 		],
 	],
 	'musician.io' => [
@@ -66844,12 +66994,18 @@ return [
 		'comments' => [
 		],
 	],
-	'xwx.me' => [
-		'suffix' => 'xwx.me',
+	'furry.biz' => [
+		'suffix' => 'furry.biz',
 		'type' => 'PRIVATE',
 		'comments' => [
 			'TransFur.io : https://www.transfur.io',
 			'Submitted by Aether <furry@org.digital>',
+		],
+	],
+	'xwx.me' => [
+		'suffix' => 'xwx.me',
+		'type' => 'PRIVATE',
+		'comments' => [
 		],
 	],
 	'*.transurl.be' => [
