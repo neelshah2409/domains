@@ -52472,12 +52472,18 @@ return [
 			'Submitted by Ales Krajnik <ales.krajnik@craynic.com>',
 		],
 	],
-	'hosting.agentlab.run' => [
-		'suffix' => 'hosting.agentlab.run',
+	'hosting.agentlab.page' => [
+		'suffix' => 'hosting.agentlab.page',
 		'type' => 'PRIVATE',
 		'comments' => [
 			'Crescendo Lab : https://agentlab.cresclab.com/',
 			'Submitted by Crescendo Lab Security <security@agentlab.run>',
+		],
+	],
+	'hosting.agentlab.run' => [
+		'suffix' => 'hosting.agentlab.run',
+		'type' => 'PRIVATE',
+		'comments' => [
 		],
 	],
 	'ctfd.io' => [
@@ -60686,6 +60692,14 @@ return [
 			'Submitted by Michael Olson <molson@medicomhealth.com>',
 		],
 	],
+	'appmedo.com' => [
+		'suffix' => 'appmedo.com',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'MEDO : https://appmedo.com',
+			'Submitted by MEDO <admin@medo.dev>',
+		],
+	],
 	'medusajs.app' => [
 		'suffix' => 'medusajs.app',
 		'type' => 'PRIVATE',
@@ -63781,6 +63795,14 @@ return [
 			'Submitted by DeepakTiwari deepak@ivylead.io',
 		],
 	],
+	'previewship.net' => [
+		'suffix' => 'previewship.net',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'PreviewShip : https://previewship.com',
+			'Submitted by PreviewShip Security <security@previewship.net>',
+		],
+	],
 	'xen.prgmr.com' => [
 		'suffix' => 'xen.prgmr.com',
 		'type' => 'PRIVATE',
@@ -64253,6 +64275,14 @@ return [
 		'comments' => [
 			'Redgate Software : https://red-gate.com',
 			'Submitted by Andrew Farries <andrew.farries@red-gate.com>',
+		],
+	],
+	'apps.redo.cloud' => [
+		'suffix' => 'apps.redo.cloud',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Redo : https://redo.com',
+			'Submitted by Redo Security <security@redo.com>',
 		],
 	],
 	'*.clusters.rdpa.co' => [
