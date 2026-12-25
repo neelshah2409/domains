@@ -63729,6 +63729,14 @@ return [
 			'Submitted by Plurabase Security <abuse@plurabase.com>',
 		],
 	],
+	'poehali.ws' => [
+		'suffix' => 'poehali.ws',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Poehali : https://poehali.dev',
+			'Submitted by Daniil Iarotskii <abuse@poehali.dev>',
+		],
+	],
 	'cans.page' => [
 		'suffix' => 'cans.page',
 		'type' => 'PRIVATE',
